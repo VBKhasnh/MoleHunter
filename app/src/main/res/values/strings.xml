@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mole Hunter</string>
+    <string name="game_title">MOLE HUNTER</string>
+    <string name="game_subtitle">Thợ săn chuột tài ba</string>
+
+    <string name="btn_play">BẮT ĐẦU CHƠI</string>
+    <string name="btn_leaderboard">BẢNG XẾP HẠNG</string>
+    <string name="btn_profile">NGƯỜI CHƠI</string>
+    <string name="btn_settings">CÀI ĐẶT</string>
+    <string name="btn_pause">TẠM DỪNG</string>
+
+    <string name="label_score">ĐIỂM</string>
+    <string name="label_time">THỜI GIAN</string>
+    <string name="label_combo">COMBO</string>
+
+    <string name="value_score_default">0</string>
+    <string name="value_time_default">01:00</string>
+    <string name="value_combo_default">x0</string>
+
+    <string name="game_level_label">MÀN 1 - EASY</string>
+    <string name="game_hint">Chạm thật nhanh khi chuột xuất hiện</string>
+
+    <string name="mole_hole_1">Lỗ chuột 1</string>
+    <string name="mole_hole_2">Lỗ chuột 2</string>
+    <string name="mole_hole_3">Lỗ chuột 3</string>
+    <string name="mole_hole_4">Lỗ chuột 4</string>
+    <string name="mole_hole_5">Lỗ chuột 5</string>
+    <string name="mole_hole_6">Lỗ chuột 6</string>
+    <string name="mole_hole_7">Lỗ chuột 7</string>
+    <string name="mole_hole_8">Lỗ chuột 8</string>
+    <string name="mole_hole_9">Lỗ chuột 9</string>
+</resources>

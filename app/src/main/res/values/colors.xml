@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main game colors -->
+    <color name="game_background">#E8F5E9</color>
+    <color name="game_primary">#43A047</color>
+    <color name="game_primary_dark">#1B5E20</color>
+    <color name="game_primary_light">#66BB6A</color>
+
+    <!-- Text colors -->
+    <color name="game_title">#2E7D32</color>
+    <color name="game_subtitle">#558B2F</color>
+    <color name="game_text_white">#FFFFFF</color>
+    <color name="game_text_dark">#263238</color>
+
+    <!-- Gameplay colors -->
+    <color name="game_gold">#FFD54F</color>
+    <color name="game_orange">#FF9800</color>
+    <color name="game_red">#E53935</color>
+    <color name="game_brown">#795548</color>
+
+</resources>

@@ -1,0 +1,36 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android build outputs
+**/build/
+*.apk
+*.aab
+
+# Android Studio local configuration
+.idea/
+*.iml
+
+# Gradle local cache
+.gradle/
+
+# Local backups and databases
+database_backup/
+*.db-wal
+*.db-shm
+
+# Operating system files
+Thumbs.db
+*.log
